@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Agrinho: Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌱 Simulador Agro Sustentável (Agrinho 2026) 🚜</h1>
+        <p class="subtitle">Encontre o equilíbrio perfeito entre produção e meio ambiente!</p>
+
+        <div class="painel-status">
+            <div class="status-card">
+                <h3>💰 Produção (Lucro)</h3>
+                <p id="txt-producao">R$ 1000</p>
+            </div>
+            <div class="status-card">
+                <h3>🌳 Meio Ambiente</h3>
+                <p id="txt-ambiente">100%</p>
+            </div>
+            <div class="status-card">
+                <h3>⚙️ Tecnologia Aplicada</h3>
+                <p id="txt-tecnologia">0%</p>
+            </div>
+        </div>
+
+        <div id="caixa-evento" class="caixa-evento">
+            <h3>📢 Evento Atual:</h3>
+            <p id="txt-evento">Clique em "Avançar Ano" para começar sua fazenda.</p>
+        </div>
+
+        <div class="acoes">
+            <button onclick="tomarDecisao('agro')">🚜 Focar em Produção Máxima</button>
+            <button onclick="tomarDecisao('sustentavel')">🔋 Investir em Tecnologia Verde</button>
+            <button onclick="tomarDecisao('preservar')">🌲 Reflorestar/Preservar APPs</button>
+        </div>
+
+        <div class="controle-tempo">
+            <button id="btn-avancar" onclick="avancarAno()">⏳ Avançar Ano (<span id="txt-ano">0</span>/10)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>

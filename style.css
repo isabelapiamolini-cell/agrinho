@@ -1,0 +1,71 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 800px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 { color: #1b5e20; }
+.subtitle { color: #666; font-style: italic; }
+
+.painel-status {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.status-card {
+    background-color: #f1f8e9;
+    padding: 15px;
+    border-radius: 10px;
+    width: 25%;
+    border: 2px solid #c8e6c9;
+}
+
+.caixa-evento {
+    background-color: #fff9c4;
+    border: 1px solid #fbc02d;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    min-height: 60px;
+}
+
+.acoes button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.acoes button:hover { background-color: #388e3c; }
+
+.controle-tempo button {
+    background-color: #1565c0;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.controle-tempo button:disabled { background-color: #ccc; cursor: not-allowed; }
